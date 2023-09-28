@@ -4,8 +4,17 @@ Source of Truth for Survey Logic Parser: https://livejohnshopkins-my.sharepoint.
 
 Statistics Tracker:
 COVID Tab: 
-> test
-> > test
+
+* Item 1
+  * Subitem 1
+  * Subitem 2
+* Item 2
+  * Subitem 1
+  * Subitem 2
+* Item 3
+  * Subitem 1
+  * Subitem 2
+
 -	Share of Total Participants with history of COVID:
 o	Number represents total participants with history of COVID. 
 o	Percentage represents number above divided by total participants.
