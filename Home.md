@@ -6,8 +6,8 @@ Statistics Tracker:
 COVID Tab: 
 
 * Item 1
-  * Subitem 1
-  * Subitem 2
+    * Subitem 1
+    * Subitem 2
 * Item 2
   * Subitem 1
   * Subitem 2
